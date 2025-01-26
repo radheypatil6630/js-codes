@@ -55,6 +55,7 @@
     align-items: center;
     gap: 2rem;
     margin-top: 5rem;
+    
 }
 
 
@@ -67,8 +68,9 @@
 
 .hero-image > div > img{
     width: 25rem;
-    transition: all 0.3s ease;
-    
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(214, 129, 129, 0.5);
+   transition: all 0.3s ease;
 }
 
 .tech-icon{
@@ -82,14 +84,6 @@
     border: 1.5px solid #6852ba;
 }
 
-.profile-img{
-    width: 370px;
-    height: 320px;
-   border-radius: 20px;
-   box-shadow: 0 0 20px rgba(214, 129, 129, 0.5);
-   transition: all 0.3s ease;
-
-}
 
 .tech-icon img{
     width: 4rem;
@@ -126,6 +120,7 @@
         width: 2.5rem;
        
     }
+   
 }
 
 @media(max-width:768px){
@@ -136,6 +131,7 @@
 
     .hero-image{
         margin-top: 2rem;
+        padding-right: 2px;
     }
 
     .hero-container h2{
@@ -192,9 +188,8 @@
          width: 2rem;
          height: 2.5rem;
    }
+   .hero-image > div > img{
+         width: 16rem;
+   }
+}
 
-   .profile-img{
-    width: 140px;
-    height: 200px;
-}
-}
