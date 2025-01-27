@@ -42,8 +42,8 @@ export const SKILLS = [
 
 export const WORK_EXPERIENCE = [
 {
-    "WORK_EXPERIENCE": [
-      {
+    
+     
         "title": "Senior Frontend Developer at Tech Innovators",
         "date": "January 2022 - Present",
         "responsibilities": [
@@ -72,6 +72,6 @@ export const WORK_EXPERIENCE = [
           "Participated in daily stand-up meetings and collaborated with senior developers to troubleshoot and resolve issues.",
           "Gained hands-on experience with version control systems, specifically Git, in a collaborative development environment."
         ]
-      }
-    ]
-  }]
+      
+  }
+]

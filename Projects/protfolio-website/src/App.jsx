@@ -3,6 +3,9 @@ import './App.css';
 import Navbar from './components/Navbar/Navbar.jsx';
 import Hero from './components/Hero/Hero.jsx';
 import Skills from './components/Skills/Skills.jsx';
+import Project from './components/Projects/Project.jsx';
+import ContactMe from './components/ContactMe/ContactMe.jsx';
+import Footer from './components/Footer/Footer.jsx';
 
 function App() {
   return (
@@ -12,8 +15,10 @@ function App() {
       
       <Hero />
       <Skills />
+      <Project/>
+      <ContactMe />
       </div>
-      
+      <Footer/>
     </>
   
 
