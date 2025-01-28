@@ -7,10 +7,10 @@ const ProjectCard = ({details}) => {
     <div className='project-card'>
         <h6>{details.title}</h6>
       
-      <div className='project-duration'>{details.date}</div>
+      <div className='project-techStack'>{details.techStack}</div>
 
     <ul>
-        {details.responsibilities.map((item) => (<li key={item}>{item}</li>))}
+        {details.features.map((item) => (<li key={item}>{item}</li>))}
     </ul>
 
     </div>

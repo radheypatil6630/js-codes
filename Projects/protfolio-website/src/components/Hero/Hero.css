@@ -31,19 +31,52 @@
     flex:1;
     padding: 0 2rem;
 }
-.hero-content h2{
+/* .hero-content h2{
     font-size: 3.8rem;
     line-height: 5rem;
     font-weight: 600;
-    margin-bottom: 1rem;
-}
+    margin-bottom: 2rem;
+} */
 
 .hero-content p{
     width: 90%;
-    font-size: 1rem;
+    font-size: 1.3rem;
     line-height: 1.8rem;
     font-weight: 40;
     
+}
+.hero-content h3{
+    font-size: 3rem;
+    line-height:3.5rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #cb1bee; 
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap;
+    animation: charByChar 3s steps(10, end) infinite;
+}
+
+/* Character-by-character reveal effect */
+@keyframes charByChar {
+    0% { width: 0; }
+    100% { width: 100%; }
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+
+
+
+h3::after {
+    content: attr(data-text);
+    position: absolute;
+    white-space: nowrap;
+    overflow: hidden;
+    width: 0;
+    animation: charByChar 3s steps(10, end) forwards;
 }
 
 
@@ -97,14 +130,15 @@
 
 
 @media(max-width:1025px){
-    .hero-content h2{
-        font-size: 3rem;
-        line-height: 4rem;
-    }
+    
 
     .hero-content p{
         font-size: 0.9rem;
         line-height: 1.6rem;
+    }
+    .hero-content h3{
+        font-size: 2.5rem;
+        line-height: 2.7rem;
     }
 
     .hero-image > div > img{
@@ -134,11 +168,9 @@
         padding-right: 2px;
     }
 
-    .hero-container h2{
-        margin-top: 3rem;
-    }
+  
     
-    .hero-content h2,.hero-content p{
+    .hero-content h3,.hero-content p{
         text-align: center;
         width: auto;
     }
@@ -161,9 +193,9 @@
 }
 
 @media(max-width:600px){
-   .hero-content h2 {
+   .hero-content h3 {
          font-size: 2.2rem;
-         line-height: 3rem;
+         line-height: 2.5rem;
    }
 
    .hero-content p{

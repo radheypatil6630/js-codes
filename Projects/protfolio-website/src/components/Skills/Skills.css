@@ -29,7 +29,7 @@
 .skills-container h5{
     font-size: 1.5rem;
     font-weight: 600;
-    margin-bottom: 3.5rem;
+    margin-bottom: 3rem;
 }
 
 .skills-content{
@@ -76,6 +76,8 @@
     .skills-container h5{
         font-size: 1.3rem;
         margin-bottom: 2rem;
+        text-align: center;
+        
     }
 
     .skills-container::after

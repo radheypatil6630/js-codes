@@ -1,8 +1,10 @@
 import React, {  useRef } from 'react'
 import './Project.css'
 import ProjectCard from './ProjectCard/ProjectCard'
-import { WORK_EXPERIENCE } from '../../utils/data';
+import { PROJECTS } from '../../utils/data';
 import Slider from 'react-slick';
+
+
 
 const Project = () => {
 const slideRef = useRef(null);
@@ -52,12 +54,15 @@ const slideRef = useRef(null);
        <Slider ref={slideRef} {...settings}>
        
        
-       {WORK_EXPERIENCE.map((item) => (
+       {PROJECTS.map((item) => (
            
         <ProjectCard key={item.title} details={item} />
         ))}
         </Slider>
         </div>
+
+
+    
     </section>
   )
 }

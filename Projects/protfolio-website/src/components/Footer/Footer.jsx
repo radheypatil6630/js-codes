@@ -5,7 +5,7 @@ import './Footer.css'
 const Footer = () => {
   return (
     <div className='footer'>
-      @2024 All rights reserved 
+      @2025 All rights reserved 
     </div>
   )
 }

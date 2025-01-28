@@ -25,7 +25,9 @@ const MobileNav = ({isOpen,toggleMenu}) => {
                             <a className='menu-item'>Contact Me</a>
                         </li>
                         
-                        <button className='contact-btn' onClick={() => { }}>Hire Me</button>
+                        <a href="/radhey-patil-resume.pdf" download="Radhey_Patil_Resume.pdf" >
+                        <button className='Download-CV-btn' onClick={() => { }}>Download CV</button>
+                        </a>
                     </ul>           
                      </div>
             </div>

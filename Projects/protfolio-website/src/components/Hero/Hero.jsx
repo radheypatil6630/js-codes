@@ -1,11 +1,12 @@
 import React from 'react'
 import './Hero.css'
 const Hero = () => {
+    const name = 'Radhey Patil'
   return (
    <section className="hero-container">
     <div className="hero-content">
-        <h2>Building Digital Experience That Inspire</h2>
-        <p>Passionate Android developer| Transforming ideas into seamies and visually stunning App solutions Lorem ipsum dolor sit amet consectetur adipisicing elit. Id veritatis hic mollitia tenetur placeat deserunt, asperiores earum aliquid voluptate quo odit, porro tempora, ratione facilis sequi ipsa totam sed eius.</p>
+        
+        <p> Hi, I’m <br/><h3> {name}  </h3> <br/> a passionate and detail-oriented developer specializing in Android App Development and Backend Development. With a strong foundation in Java and Spring Boot, I build robust, scalable, and user-friendly applications that solve real-world problems. I thrive on turning ideas into functional, high-performance software and am always eager to learn and adapt to new technologies.</p>
         </div>
 
         <div className="hero-image">
@@ -14,12 +15,12 @@ const Hero = () => {
                     <img className='' src='./assets/images/react-icon.png' alt='react-img' />
                 </div>
                
-                    <img className='profile-img' src='./assets/images/profile-img.jpg' alt='Profile-img' />
+                    <img className='profile-img' src='./assets/images/radhey.jpg' alt='Profile-img' />
                 </div>
 
             <div>
                 <div className='tech-icon'>
-                    <img src='./assets/images/html-icon.png' alt='html-img' />
+                    <img src='./assets/images/spring_boot_icon.png' alt='spring_boot-img' />
                 </div>
                 <div className='tech-icon'>
                     <img src='./assets/images/java-icon.png' alt='java-img' />

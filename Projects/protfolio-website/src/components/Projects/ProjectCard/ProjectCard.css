@@ -3,7 +3,7 @@
     border-radius: 0.65rem;
     border: 1.5px solid #6751b9;
     padding: 1.5rem 1rem;
-    margin:  0 1rem;
+    margin:  1rem 2rem;
     color: white;
 }
 
@@ -13,7 +13,7 @@
     font-weight: 500;
 }
 
-.project-duration{
+.project-techStack{
     display: inline-block;
     font-size: 0.7rem;
     font-weight: 400;
@@ -24,9 +24,9 @@
 }
 
 .project-card ul li{
-    font-size: 0.8rem;
+    font-size: 0.9rem;
     list-style: none;
-    font-weight: 400;
+    font-weight: 500;
     position: relative;
     margin-bottom: 0.5rem;
 }

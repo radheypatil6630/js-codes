@@ -3,18 +3,20 @@ export const SKILLS = [
     title: "Frontend",
     icon: "./assets/images/frontend_icon.png",
     skills: [
-        { skill: "HTML", percentage: "90%" },
-        { skill: "CSS", percentage: "85%" },
-        { skill: "JavaScript", percentage: "80%" },
         { skill: "React", percentage: "75%" },
+        { skill: "Android development", percentage: "85%" },
+        { skill: "HTML", percentage: "90%" },
+        { skill: "CSS", percentage: "80%" },
+        { skill: "JavaScript", percentage: "70%" },
+        
+       
     ]
 },
 {
     title: "Backend",
     icon: "./assets/images/backend_icon.png",
     skills: [
-        { skill: "Node.js", percentage: "75%" },
-        { skill: "Express.js", percentage: "70%" },
+        { skill: "Spring boot", percentage: "65%" },
         { skill: "MongoDB", percentage: "65%" },
         { skill: "REST APIs", percentage: "80%" },
     ]
@@ -25,8 +27,8 @@ export const SKILLS = [
     skills: [
         { skill: "Git & Github", percentage: "85%" },
         { skill: "Visual Studio Code", percentage: "75%" },
-        { skill: "Webpack", percentage: "60%" },
-        { skill: "Responsive Design", percentage: "70%" },
+        { skill: "Android Studio", percentage: "85%" },
+        { skill: "Responsive Design", percentage: "65%" },
     ]
 },
 {
@@ -34,44 +36,72 @@ export const SKILLS = [
     icon: "./assets/images/soft_skills_icon.png",
     skills: [
         { skill: "Problem-solving", percentage: "80%" },
-        { skill: "Collaboration", percentage: "85%" },
+        { skill: "Collaboration", percentage: "75%" },
         { skill: "Attention to Detail", percentage: "75%" },
     ]
 }]
 
 
 export const WORK_EXPERIENCE = [
-{
-    
-     
-        "title": "Senior Frontend Developer at Tech Innovators",
-        "date": "January 2022 - Present",
-        "responsibilities": [
-          "Led a team of frontend developers in the redesign of the company's flagship product, resulting in a 30% increase in user engagement.",
-          "Implemented advanced CSS animations and transitions to enhance the overall user experience.",
-          "Collaborated with UX/UI designers to translate wireframe and mockups into responsive and interactive web applications.",
-          "Introduced and integrated Vue.js into the tech stack, improving code maintainability and development efficiency."
-        ]
-      },
-      {
-        "title": "Junior Web Developer at Digital Solutions",
-        "date": "June 2020 - December 2021",
-        "responsibilities": [
-          "Developed and maintained client websites, ensuring high-quality standards and timely project delivery.",
-          "Implemented SEO best practices, leading to a 25% increase in organic search traffic for key clients.",
-          "Worked closely with the design team to create pixel-perfect, cross-browser-compatible web pages.",
-          "Conducted code reviews and mentored junior developers in adopting best coding practices."
-        ]
-      },
-      {
-        "title": "Frontend Intern at Web Studio",
-        "date": "May 2019 - August 2019",
-        "responsibilities": [
-          "Assisted in the development of a new e-commerce platform, contributing to the implementation of frontend features.",
-          "Conducted performance optimization tasks, resulting in a 15% improvement in page load times.",
-          "Participated in daily stand-up meetings and collaborated with senior developers to troubleshoot and resolve issues.",
-          "Gained hands-on experience with version control systems, specifically Git, in a collaborative development environment."
-        ]
-      
+  {
+    "title": "Java Developer Intern at Drishti Software Solutions",
+    "date": "June 2024",
+    "responsibilities": [
+      "Contributed to ELIMS, a cement software service built using the Java ZKoss framework, enhancing its functionality and performance.",
+      "Gained hands-on experience in developing and maintaining enterprise-level software.",
+      "Completed multiple freelance projects, delivering real-time solutions for engineering students."
+    ]
+  },
+  {
+    "title": "Trainee at Dassault Systèmes (Ongoing)",
+    "date": "Oct 2024",
+    "responsibilities": [
+      "Undergoing online training led by professional trainers from Dassault Systèmes.",
+      "Acquiring expertise in JavaScript, C++ (DLL programming), and class interface implementation.",
+      "Enhancing technical proficiency for real-world engineering solutions."
+    ]
   }
-]
+];
+
+export const PROJECTS = [
+  {
+    "title": "Dypcet Clubs",
+    "techStack": "MERN Stack",
+    "description": "Developed DYPCETClubs.live, a platform to streamline club activities and student engagement.",
+    "features": [
+      "Event hosting and seamless registration for 20+ college clubs.",
+      "AI-powered quiz creation for progress tracking and evaluation.",
+      "Personalized accounts for club leaders to manage notifications and hire members."
+    ]
+  },
+  {
+    "title": "Rudraksha – Women Safety App",
+    "techStack": "flutter,dart, Firebase Authentication",
+    "description": "Developed an Android application aimed at enhancing women’s safety during critical situations.",
+    "features": [
+      "Shake detection to trigger an emergency alert.",
+      "Automatic sending of real-time location coordinates via SMS.",
+      "Enabled tracking and timely assistance to prevent dangerous situations."
+    ]
+  },
+  {
+    "title": "Ayurveda Product Store",
+    "techStack": "Android, Firebase",
+    "description": "Developed an e-commerce platform for Ayurvedic products with three categories: cosmetics, food, and medicine.",
+    "features": [
+      "Users can browse and buy Ayurvedic products.",
+      "Detailed history tracking of purchased products.",
+      "Dummy cart checkout for testing the shopping flow."
+    ]
+  },
+  {
+    "title": "Apna Job Finder",
+    "techStack": "Java, MySQL",
+    "description": "A job portal connecting recruiters and job seekers.",
+    "features": [
+      "Recruiters can add jobs and review applications.",
+      "Job seekers can apply based on job availability.",
+      "Recruiters have permission to accept or reject job requests."
+    ]
+  }
+];
