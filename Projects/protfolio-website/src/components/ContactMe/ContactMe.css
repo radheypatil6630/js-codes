@@ -16,6 +16,10 @@
     color: #fff;
 }
 
+#github{
+    color: #fff;
+    font-size: 1.5rem;
+}
 
 @media (max-width: 768px){
     .contact-content{

@@ -16,7 +16,7 @@ const ContactMe = () => {
         <div style={{flex:1}}>
           <ContactInfoCard iconUrl='./assets/images/email-icon.png' text='radheypatil6630@gmail.com'/>
 
-          <ContactInfoCard iconUrl='./assets/images/github_icon.png' text='https://github.com/radheypatil6630'/>
+          <a id='github' href='https://github.com/radheypatil6630'> <ContactInfoCard iconUrl='./assets/images/github_icon.png' text='Github.com'/></a>
         </div>
 
         <div style={{flex:1}}>

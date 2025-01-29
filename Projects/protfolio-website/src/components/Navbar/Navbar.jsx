@@ -3,6 +3,7 @@ import './Navbar.css'
 import MenuIcon from '@mui/icons-material/Menu';
 import CloseIcon from '@mui/icons-material/Close';
 import MobileNav from './MobileNav/MobileNav';
+import { useNavigate } from 'react-router-dom';
 
 const Navbar = () => {
 
@@ -12,6 +13,8 @@ const Navbar = () => {
   const toggleMenu = () => {
     setOpenMenu(!openMenu)
   }
+
+  // const navigate = useNavigate();
 
   return (
     <>
@@ -24,16 +27,16 @@ const Navbar = () => {
 
           <ul>
             <li>
-              <a className='menu-item'>Home</a>
+              <a href='http://localhost:3000/' className='menu-item'>Home</a>
             </li>
             <li>
-              <a className='menu-item'>Skills</a>
+              <a href='http://localhost:3000/Skills' className='menu-item'>Skills</a>
             </li>
             <li>
-              <a className='menu-item'>Experience</a>
+              <a href='http://localhost:3000/Experience' className='menu-item'>Experience</a>
             </li>
             <li>
-              <a className='menu-item'>Contact Me</a>
+              <a href='http://localhost:3000/ContactMe' className='menu-item'>Contact Me</a>
             </li>
             <a href="/radhey-patil-resume.pdf" download="Radhey_Patil_Resume.pdf" >
               <button className='Download-CV-btn' onClick={() => { }}>Download CV</button>
