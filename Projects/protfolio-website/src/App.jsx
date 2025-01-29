@@ -1,5 +1,7 @@
-import logo from './logo.svg';
+
 import './App.css';
+// import { toast } from 'react-toastify';
+// import { useEffect } from 'react';
 import Navbar from './components/Navbar/Navbar.jsx';
 import Hero from './components/Hero/Hero.jsx';
 import Skills from './components/Skills/Skills.jsx';
@@ -7,10 +9,11 @@ import Project from './components/Projects/Project.jsx';
 import ContactMe from './components/ContactMe/ContactMe.jsx';
 import Footer from './components/Footer/Footer.jsx';
 import WorkExperience from './components/WorkExperience/WorkExperience.jsx';
-// import Home from '';
+
 import { BrowserRouter, Route, Routes } from 'react-router-dom';
 
 function App() {
+  
   return (
     <>
       <Navbar />
@@ -24,7 +27,7 @@ function App() {
         
         </Routes>
       </BrowserRouter>
-
+     
     </>
 
 

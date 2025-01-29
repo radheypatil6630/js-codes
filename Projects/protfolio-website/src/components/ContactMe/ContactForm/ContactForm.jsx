@@ -1,6 +1,8 @@
 import React, { useRef }  from 'react'
 import './ContactForm.css'
 import emailjs from '@emailjs/browser';
+// import { toast } from 'react-toastify';
+// import 'react-toastify/dist/ReactToastify.css';
 
 const ContactForm = () => {
   const form = useRef();
@@ -14,9 +16,12 @@ const ContactForm = () => {
       })
       .then(
         () => {
+          
+          alert('Email sent successfully!');
           console.log('SUCCESS!');
         },
         (error) => {
+         alert('Failed to send email. Please try again later.');
           console.log('FAILED...', error.text);
         },
       );
@@ -25,15 +30,16 @@ const ContactForm = () => {
     <div className='contact-form-content'>
      <form ref={form} onSubmit={sendEmail}>
         <div className='name-container'>
-            <input type='text' name="user_name" placeholder='First Name' />
-            {/* <input type='text' placeholder='Last Name' name='lastname'/> */}
+            <input type='text' name="user_name" placeholder='First Name' required />
             </div>
             
-            <input type='text' placeholder='email' name="user_email"/>
-            <textarea type="text"  name="message" placeholder='Message' rows={3}/>
+            <input type='email' placeholder='email' name="user_email" required/>
+            <textarea type="text"  name="message" placeholder='Message' rows={3} required/>
 
             <button  type="submit" value="Send" >Send</button>
         </form> 
+
+        
     </div>
   )
 }
