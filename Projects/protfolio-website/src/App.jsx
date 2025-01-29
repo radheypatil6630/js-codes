@@ -1,7 +1,5 @@
 
 import './App.css';
-// import { toast } from 'react-toastify';
-// import { useEffect } from 'react';
 import Navbar from './components/Navbar/Navbar.jsx';
 import Hero from './components/Hero/Hero.jsx';
 import Skills from './components/Skills/Skills.jsx';
