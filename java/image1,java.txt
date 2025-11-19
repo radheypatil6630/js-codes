@@ -1,0 +1,16 @@
+import javax.swing.*;
+import java.awt.*;
+import.java.applet.*;
+
+/*<applet code="image1"width=300 height=300>
+<applet>*/
+
+public class image1 extends JApplet
+{
+Container cp=getContentPane();
+JLabel l=new JLabel("enter name");
+public void init()
+{
+cp.add(l);
+}
+}
