@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Express Simple Demo</title>
+</head>
+<body>
+
+<h1>Express CRUD Demo</h1>
+
+<h3>Insert (POST)</h3>
+<input id="postInput" placeholder="Enter name">
+<button onclick="callPost()">Insert</button>
+<p id="postOutput"></p>
+
+<h3>Get All (GET)</h3>
+<button onclick="callGet()">Fetch All</button>
+<pre id="getOutput"></pre>
+
+<h3>Update (PUT)</h3>
+<input id="updateIndex" placeholder="Enter index (0,1,2...)">
+<input id="updateValue" placeholder="Enter new name">
+<button onclick="callPut()">Update</button>
+<p id="putOutput"></p>
+
+<script>
+  // GET → show all inserted data
+  function callGet() {
+    fetch('/getall')
+      .then(res => res.json())
+      .then(data => document.getElementById("getOutput").innerText = JSON.stringify(data, null, 2));
+  }
+
+  // POST → insert new name
+  function callPost() {
+    const value = document.getElementById("postInput").value;
+    fetch('/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ value })
+    })
+    .then(res => res.text())
+    .then(text => document.getElementById("postOutput").innerText = text);
+  }
+
+  // PUT → update a value by index
+  function callPut() {
+    const index = document.getElementById("updateIndex").value;
+    const value = document.getElementById("updateValue").value;
+
+    fetch('/update', {
+      method: 'PUT',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ index, value })
+    })
+    .then(res => res.text())
+    .then(text => document.getElementById("putOutput").innerText = text);
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+.counter-container{
+
+    width: 20rem;
+    margin: 0 auto;
+    padding: 10px;
+    display:  flex;
+    flex-direction:  column;
+    justify-content: center;
+    align-items: center;
+    background-color: azure;
+    border: solid 1px;
+    overflow: unset;
+}
+
+.btn{
+    background-color: rgb(47, 47, 202);
+    color: white;
+    justify-content: center;
+    align-items: center;
+}
+

@@ -1,0 +1,5 @@
+console.log("PID",process.pid)
+console.log("PID",process.platform)
+console.log("PID",process.cwd())
+console.log("PID",process.version)
+console.log("PID",process.on)
